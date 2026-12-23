@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://beatrizrosseto.adv.br/registro-de-marca">
+<link rel="canonical" href="https://beatrizrossetoadvocacia.com.br/registro-de-marca">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -834,7 +834,7 @@
       links.classList.add('open'); btn.classList.add('open');
       btn.setAttribute('aria-label', 'Fechar menu');
       overlay = document.createElement('div');
-      overlay.style.cssText = 'position:fixed;inset:0;z-index:150;background:rgba(0,0,0,.55);backdrop-filter:blur(2px);';
+      overlay.style.cssText = 'position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.55);backdrop-filter:blur(2px);';
       overlay.addEventListener('click', closeMenu);
       document.body.appendChild(overlay);
       document.body.style.overflow = 'hidden';
@@ -849,5 +849,7 @@
     links && links.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
   })();
 </script>
+
+<style>@media (max-width: 960px) { .nav-logo-img { height: 64px !important; } }</style>
 </body>
 </html>
